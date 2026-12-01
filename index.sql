@@ -32,8 +32,7 @@ WITH RECURSIVE jours AS (
     UNION ALL
     SELECT jour + 1
     FROM jours
-    WHERE jour < 31
-)
+    WHERE jour < 24)
 SELECT
     COALESCE( lpad(j.jour::text, 2, '0') || '  décembre ') AS title,
 
