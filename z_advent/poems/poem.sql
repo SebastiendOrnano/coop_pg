@@ -10,7 +10,7 @@ SELECT
     'html' AS component,
     '<div class="illustration_poem">' AS html;
 SELECT 
-    '<img  alt=".."  src="'||(SELECT poem_image FROM advent_poems WHERE poem_id = $poem_id::INTEGER)|| '" />' AS html;
+    '<img  alt=".."  src="'||(SELECT poem_image_url FROM advent_poems WHERE poem_id = $poem_id::INTEGER)|| '" />' AS html;
 SELECT 
     '</div>' AS html;
 

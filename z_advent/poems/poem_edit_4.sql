@@ -52,7 +52,13 @@ SELECT
 
 SELECT 
     'file' AS type, 
-    'poem_music' AS name,
+    'poem_image_url' AS name,
+    'Image à insérer' AS label,
+    'image/*' AS accept;    
+
+SELECT 
+    'file' AS type, 
+    'poem_music_url' AS name,
     'Musique à insérer' AS label,
     'audio/*' AS accept;
 
